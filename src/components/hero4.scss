@@ -1,0 +1,26 @@
+.hero4{
+    background-color: #F4F0F8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    h1{
+        font-family: "Sen", sans-serif;
+        font-size: 56px;
+        font-weight: 700;
+    }
+    p{
+        color: #6D6E76;
+        font-size: 16px;
+        font-weight: 400;
+        margin-top: -20px;
+        text-align: center;
+        font-family: "Inter", sans-serif
+    }
+    h2{
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        
+        font-size: 16px;
+        margin-bottom: 50px;
+    }
+}

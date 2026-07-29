@@ -1,0 +1,31 @@
+.hero2{
+    background-color:#F4F0F8 ;
+    display: flex;
+    justify-content: space-between;
+      font-family: "Sen", sans-serif;
+    height: 500px;
+    .text{
+        
+        padding-left: 80px;
+        h3{
+        font-weight: 100;
+        padding-top: 93px;
+        font-size: 16px;
+
+        }
+    }
+    button{
+        width: 204px;
+        height: 56px;
+        border: 0;
+       
+        font-weight: 700;
+        font-size:18px ;
+        font-family: "Sen", sans-serif;
+        background-color: rgba(243, 219, 85, 0.884);
+    }
+    img{
+        padding-top: 80px;
+        padding-right: 80px;
+    }
+}

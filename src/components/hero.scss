@@ -1,0 +1,58 @@
+:root{
+    width: 1440px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+
+}
+
+.hero{
+    
+    .back{
+        background-color: rgba(0, 0, 0, 0.747);
+        height: 790px;
+        
+    }
+    background-image: url(../assets/img1.png);
+    height: 790px;
+     font-family: "Sen", sans-serif;
+    color: aliceblue;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -19px;
+    button{
+        width: 204px;
+        height: 56px;
+        border: 0;
+        margin-left: 81px;
+        font-weight: 700;
+        font-size:18px ;
+        font-family: "Sen", sans-serif;
+        background-color: rgba(243, 219, 85, 0.884);
+    }
+    h3{
+        font-weight: 100;
+        padding-top: 128px;
+        font-size: 16px;
+        padding-left: 81px;
+        span{
+            font-weight: 700;
+        }
+    }
+    .text{
+            margin: 128px 82px;
+        }
+        h1{
+            margin-left: 81px;
+            font-size: 56px;
+        }
+        p{
+            margin-left: 81px;
+            font-weight: 100;
+            span{
+                color: rgba(255, 217, 0, 0.884);
+            }
+        }
+        
+
+}

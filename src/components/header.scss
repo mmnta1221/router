@@ -1,0 +1,34 @@
+header{
+    height: 80px;
+    background-color: #232536;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    margin: 0;
+    nav{
+        list-style: none;
+        color: aliceblue;
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+          font-family: "Inter", sans-serif;
+        align-items: center;
+        font-size: 16px;
+        
+    }
+    button{
+        width: 179px;
+        height: 56px;
+        border: 0;
+        background-color: white;
+        font-size: 18px;
+        font-weight: 700;
+
+    }
+   
+}
+ .link{
+        text-decoration: none;
+        color: aliceblue;
+    }
